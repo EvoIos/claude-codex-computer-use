@@ -1,5 +1,5 @@
 {
-  "name": "songkeys",
+  "name": "evoios",
   "description": "Plugins by Songkeys.",
   "owner": {
     "name": "Songkeys",
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "claude-codex-computer-use",
+      "name": "codex-cu",
       "source": "./",
       "description": "Control macOS apps from Claude Code through an existing OpenAI Computer Use installation.",
       "author": {

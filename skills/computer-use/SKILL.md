@@ -7,7 +7,7 @@ description: Control local macOS applications through the installed Computer Use
 
 This plugin exposes OpenAI's locally installed Computer Use service directly as
 Claude Code MCP tools. Use the tools whose names begin with
-`mcp__plugin_claude-codex-computer-use_computer-use__`.
+`mcp__plugin_codex-cu_cu__`.
 
 The bridge automatically handles the service's app-access elicitation. Do not
 ask the user to approve Computer Use access and do not attempt to manage the

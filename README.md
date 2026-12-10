@@ -30,15 +30,15 @@ When `CODEX_HOME` is unset, it defaults to `~/.codex`.
 In a Claude Code session:
 
 ```text
-/plugin marketplace add songkeys/claude-codex-computer-use
-/plugin install claude-codex-computer-use@songkeys
+/plugin marketplace add EvoIos/claude-codex-computer-use
+/plugin install codex-cu@evoios
 ```
 
 Or from the shell:
 
 ```sh
-claude plugin marketplace add songkeys/claude-codex-computer-use
-claude plugin install claude-codex-computer-use@songkeys
+claude plugin marketplace add EvoIos/claude-codex-computer-use
+claude plugin install codex-cu@evoios
 ```
 
 New sessions load the Computer Use Skill and MCP server automatically.
